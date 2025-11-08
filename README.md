@@ -1,3 +1,84 @@
+# GitHub Analyzer
+
+A small React + Vite web app for analyzing GitHub repositories. This repository contains a Vite-powered React frontend scaffolded with TailwindCSS and ESLint.
+
+## What this project contains
+
+- React 18 + Vite
+- TailwindCSS for styling
+- ESLint configuration for linting
+
+## Prerequisites
+
+- Node.js (v18 or newer recommended)
+- npm (bundled with Node) or another package manager
+
+## Install
+
+From the project root, install dependencies:
+
+```bash
+npm install
+```
+
+## Development (run locally)
+
+Start the Vite dev server with hot-reload:
+
+```bash
+npm run dev
+```
+
+Open the URL shown in the terminal (usually http://localhost:5173).
+
+## Build for production
+
+```bash
+npm run build
+```
+
+This writes the production-ready files to the `dist/` directory.
+
+To preview the production build locally:
+
+```bash
+npm run preview
+```
+
+## Lint
+
+Run ESLint across the project:
+
+```bash
+npm run lint
+```
+
+## Project structure (high level)
+
+- `index.html` — app entry HTML
+- `src/` — React source files
+- `public/` — static assets
+- `vite.config.js` — Vite configuration
+- `tailwind.config.cjs` & `postcss.config.cjs` — Tailwind/PostCSS config
+
+## Contributing
+
+1. Fork the repo and create a feature branch.
+2. Make changes and add tests where appropriate.
+3. Open a PR with a clear description of your changes.
+
+## License
+
+This project does not include a license file. Add a license (`LICENSE`) if you plan to allow reuse.
+
+---
+
+If you'd like, I can also:
+
+- commit this README and other project files, or
+- create a GitHub repository and push the commits for you.
+
+Tell me which next step you want.
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
